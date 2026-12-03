@@ -14,7 +14,7 @@ if(!class_exists('brAdminMenu')) {
 
         public function adminEnqueueScripts($hook) {
             // Only load the dashboard bundle on this plugin's own admin page.
-            if ( $hook !== $this->page_hook ) {
+            if ( $hook !== $this->page_hook && $hook !== GRBB_Deal::$hookSuffix ) {
                 return;
             }
             wp_enqueue_style( 'grbb-admin-dashboard', GRBB_DIR . 'build/admin-dashboard.css', [], GRBB_PLUGIN_VERSION );
@@ -51,7 +51,9 @@ if(!class_exists('brAdminMenu')) {
                         'show'       => class_exists( 'GRBB_BFCM_Notice' ) ? GRBB_BFCM_Notice::get_instance()->is_active() : false,
                         'nonce'      => wp_create_nonce( 'grbb_bfcm_dismiss_nonce' ),
                         'ajaxUrl'    => admin_url( 'admin-ajax.php' ),
-                        'pricingUrl' => 'https://bplugins.com/products/business-reviews/pricing/?utm_source=plugin_dashboard&utm_medium=bfcm_banner&utm_campaign=bfcm2026',
+                        'pricingUrl' => GRBB_Deal::url(),
+                        'endTime'    => GRBB_Deal::endTime() * 1000,
+                        'offText'    => GRBB_Deal::offText(),
                     ],
                 ] ) ); ?>'
             >

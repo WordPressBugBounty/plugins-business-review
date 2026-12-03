@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Business Reviews – build trust with real customer feedback 1.0.22\n"
+"Project-Id-Version: Business Reviews – build trust with real customer feedback 1.0.23\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/business-review\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-17T03:55:40+00:00\n"
+"POT-Creation-Date: 2026-12-02T05:39:37+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: business-review\n"
@@ -51,11 +51,44 @@ msgstr ""
 msgid "Unknown Yelp API error."
 msgstr ""
 
+#: business-review/includes/BFCMNotice.php:271
+msgid "Business Reviews' Biggest Black Friday Sale is Live – Up to 45% OFF!"
+msgstr ""
+
+#: business-review/includes/BFCMNotice.php:274
+#: includes/BFCMNotice.php:267
+msgid "The biggest deal of the year just arrived early! This is your once-a-year opportunity to upgrade to Business Reviews Pro at an exclusive price. Unlock multi-platform reviews from Google, Facebook, Yelp, and Trustpilot with schema markup to build instant trust and boost conversions!"
+msgstr ""
+
+#: business-review/includes/BFCMNotice.php:277
+#: includes/BFCMNotice.php:270
+msgid "Google & Facebook Reviews"
+msgstr ""
+
+#: business-review/includes/BFCMNotice.php:278
+#: includes/BFCMNotice.php:271
+msgid "Yelp & Trustpilot Integration"
+msgstr ""
+
+#: business-review/includes/BFCMNotice.php:279
+#: includes/BFCMNotice.php:272
+msgid "SEO Review Schema Markup"
+msgstr ""
+
+#: business-review/includes/BFCMNotice.php:280
+#: includes/BFCMNotice.php:273
+msgid "Badge & Grid Layouts"
+msgstr ""
+
+#: business-review/includes/BFCMNotice.php:287
+#: includes/BFCMNotice.php:280
+msgid "Unlock PRO Features →"
+msgstr ""
+
 #: business-review/includes/custom-post.php:22
 #: business-review/includes/custom-post.php:23
 #: includes/custom-post.php:22
 #: includes/custom-post.php:23
-#: business-review/build/index.js:1
 msgid "Business Review"
 msgstr ""
 
@@ -116,46 +149,62 @@ msgstr ""
 msgid "Go Pro!"
 msgstr ""
 
-#: business-review/index.php:88
-#: index.php:99
+#: business-review/index.php:86
+msgid "Black Friday: Save 45%!"
+msgstr ""
+
+#: business-review/index.php:99
+#: index.php:101
 msgid "Docs & FAQs"
 msgstr ""
 
-#: business-review/index.php:91
-#: index.php:102
+#: business-review/index.php:102
+#: index.php:104
 msgid "Demos"
 msgstr ""
 
-#: includes/BFCMNotice.php:271
-msgid "Business Reviews' Biggest Black Friday Sale is Live – Up to 45% OFF!"
+#. translators: %s: The discount, e.g. "45%" or "up to 60%".
+#: includes/BFCMNotice.php:262
+#, php-format
+msgid "Business Reviews' Biggest Black Friday Sale is Live – Save %s!"
 msgstr ""
 
-#: includes/BFCMNotice.php:274
-msgid "The biggest deal of the year just arrived early! This is your once-a-year opportunity to upgrade to Business Reviews Pro at an exclusive price. Unlock multi-platform reviews from Google, Facebook, Yelp, and Trustpilot with schema markup to build instant trust and boost conversions!"
+#. translators: %d: Lifetime discount percentage.
+#: includes/Deal.php:47
+#, php-format
+msgid "up to %d%%"
 msgstr ""
 
-#: includes/BFCMNotice.php:277
-msgid "Google & Facebook Reviews"
+#. translators: %d: Discount percentage.
+#: includes/Deal.php:49
+#, php-format
+msgid "%d%%"
 msgstr ""
 
-#: includes/BFCMNotice.php:278
-msgid "Yelp & Trustpilot Integration"
+#. translators: %d: Lifetime discount percentage.
+#: includes/Deal.php:65
+#, php-format
+msgid "UP TO %d%%"
 msgstr ""
 
-#: includes/BFCMNotice.php:279
-msgid "SEO Review Schema Markup"
+#. translators: %d: Discount percentage.
+#: includes/Deal.php:67
+#, php-format
+msgid "%d%% OFF"
 msgstr ""
 
-#: includes/BFCMNotice.php:280
-msgid "Badge & Grid Layouts"
+#: includes/Deal.php:71
+msgid "Black Friday Deal"
 msgstr ""
 
-#: includes/BFCMNotice.php:287
-msgid "Unlock PRO Features →"
+#: includes/Deal.php:72
+msgid "Black Friday"
 msgstr ""
 
+#. translators: %s: The discount, e.g. "45%" or "up to 60%".
 #: index.php:86
-msgid "Black Friday: Save 45%!"
+#, php-format
+msgid "Get Pro Now and Save %s in this BFCM!"
 msgstr ""
 
 #: assets/js/admin.js:7
@@ -163,312 +212,65 @@ msgstr ""
 msgid "Copied Successfully!"
 msgstr ""
 
-#: business-review/build/index.js:1
-msgid "Default (let Google choose)"
+#: build/admin-dashboard.js:2
+msgid "Black Friday · Cyber Monday"
 msgstr ""
 
-#: business-review/build/index.js:1
-msgid "Facebook"
+#: build/admin-dashboard.js:2
+msgid "You are on the free version. Upgrade at our lowest price of the year and unlock more Facebook reviews, Masonry and Carousel layouts, reviews as toast pop-ups and full typography controls."
 msgstr ""
 
-#: business-review/build/index.js:1
-msgid "Remove Authorization"
+#: build/admin-dashboard.js:2
+msgid "More Facebook reviews"
 msgstr ""
 
-#: business-review/build/index.js:1
-msgid "Connect your Facebook Page by clicking the button below."
+#: build/admin-dashboard.js:2
+msgid "Show up to 500 page reviews instead of six"
 msgstr ""
 
-#: business-review/build/index.js:1
-msgid "Get Help"
+#: build/admin-dashboard.js:2
+msgid "Masonry and Carousel layouts"
 msgstr ""
 
-#: business-review/build/index.js:1
-msgid "Login with facebook"
+#: build/admin-dashboard.js:2
+msgid "Plus the Grid 4 layout"
 msgstr ""
 
-#: business-review/build/index.js:1
-msgid "Google"
+#: build/admin-dashboard.js:2
+msgid "Reviews as toast pop-ups"
 msgstr ""
 
-#: business-review/build/index.js:1
-msgid "Google Place API Key"
+#: build/admin-dashboard.js:2
+msgid "Show your reviews one by one in a corner of the page"
 msgstr ""
 
-#: business-review/build/index.js:1
-msgid "Google Place ID"
+#: build/admin-dashboard.js:2
+msgid "Toast position, duration and animation"
 msgstr ""
 
-#: business-review/build/index.js:1
-msgid "Review Language"
+#: build/admin-dashboard.js:2
+msgid "Six positions with Slide, Flip, Zoom or Bounce"
 msgstr ""
 
-#: business-review/build/index.js:1
-msgid "Reviews will be translated into this language by Google."
+#: build/admin-dashboard.js:2
+msgid "Typography controls"
 msgstr ""
 
-#: business-review/build/index.js:1
-msgid "Google returns reviews written in this language, untranslated. Leave as Default to let Google decide, which usually shows the English reviews."
+#: build/admin-dashboard.js:2
+msgid "Fonts for the name, time, review text and \"Posted on\" line"
 msgstr ""
 
-#: business-review/build/index.js:1
-msgid "Translate reviews to the selected language"
+#: build/admin-dashboard.js:2
+msgid "Review text limit"
 msgstr ""
 
-#: business-review/build/index.js:1
-msgid "When on, Google translates every review into the language chosen above. When off, reviews are shown in their original language."
+#: build/admin-dashboard.js:2
+msgid "Shorten long reviews with a Show More button"
 msgstr ""
 
-#: business-review/build/index.js:1
-msgid "Yelp"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid " Yelp API Key"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Yelp Business URL"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Save Information"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Authorization Or Access Token Required"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Connect your Google, Facebook, or Yelp account by adding an API key to start displaying your reviews."
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Configure Api Key"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Slide"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Flip"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Zoom"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Bounce"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Top Left"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Top Right"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Top Center"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Bottom Left"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Bottom Right"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Bottom Center"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Default"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Grid 1"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Grid 2"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Grid 3"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "General"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Style"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Review Type"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Top Position"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Middle"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Bottom"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Clear Cache"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "The Business Reviews plugin caches data from Google, Facebook, and Yelp to improve loading speed. Once enabled, you can clear the cache anytime to fetch the latest reviews."
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Toast"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Add a notification toast to your website that displays new reviews as they come in. This helps to show social proof and encourage more people to leave reviews.(Toast Position, Toast Duration, Toast Animation)"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Elements"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Image"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Name"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Time"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Icon"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Ratting"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Review Text"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Review Text Limit option is available in the Premium version."
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Layouts"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Select Layout"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Columns:"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Column Gap:"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Row Gap:"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Layout Grid 4, Masonry, Carousel and Toast options is available in the Premium version."
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Wrapper"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Background:"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Padding"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Card"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Header background:"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Border"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Radius:"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Shadow:"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Hover Shadow:"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Quote Icon"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Color"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Hover Color"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Typography options are available in the Premium version."
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Rating Icon"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Posted On"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Text Color"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Author Color"
-msgstr ""
-
-#: business-review/build/index.js:1
-msgid "Show Text"
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "Sale ends %s. Prices are in USD."
 msgstr ""
 
 #: build/block.json

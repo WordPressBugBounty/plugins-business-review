@@ -3,7 +3,6 @@
  * BFCM 2026 Banner & Admin Notice for Business Reviews
  *
  * Handles the Black Friday / Cyber Monday 2026 promotion banner and notice.
- * Expiry: December 5, 2026.
  *
  * @package BusinessReview
  */
@@ -16,11 +15,6 @@ if ( ! class_exists( 'GRBB_BFCM_Notice' ) ) {
     class GRBB_BFCM_Notice {
 
         private static $instance = null;
-
-        /**
-         * End date for BFCM 2026 promotion (December 5, 2026 23:59:59 UTC).
-         */
-        const EXPIRY_TIMESTAMP = 1796515199;
 
         public static function get_instance() {
             if ( null === self::$instance ) {
@@ -38,15 +32,11 @@ if ( ! class_exists( 'GRBB_BFCM_Notice' ) ) {
          * Check if promotion is currently active and not dismissed.
          */
         public function is_active() {
-            if ( time() > self::EXPIRY_TIMESTAMP ) {
+            if ( ! GRBB_Deal::isActive() ) {
                 return false;
             }
 
             if ( get_user_meta( get_current_user_id(), 'grbb_bfcm_2026_dismissed', true ) ) {
-                return false;
-            }
-
-            if ( function_exists( 'grbb_fs' ) && grbb_fs()->can_use_premium_code() ) {
                 return false;
             }
 
@@ -87,7 +77,6 @@ if ( ! class_exists( 'GRBB_BFCM_Notice' ) ) {
             }
 
             $nonce       = wp_create_nonce( 'grbb_bfcm_dismiss_nonce' );
-            $pricing_url = 'https://bplugins.com/products/business-reviews/pricing/?utm_source=all_business_reviews&utm_medium=bfcm_banner&utm_campaign=bfcm2026';
             ?>
             <div id="grbbBfcmBannerWrap" style="display:none;">
                 <style>
@@ -268,7 +257,11 @@ if ( ! class_exists( 'GRBB_BFCM_Notice' ) ) {
 
                     <div class="grbbBfcmContent">
                         <div class="grbbBfcmHeaderRow">
-                            <h3 class="grbbBfcmTitle"><?php esc_html_e( "Business Reviews' Biggest Black Friday Sale is Live – Up to 45% OFF!", 'business-review' ); ?></h3>
+                            <h3 class="grbbBfcmTitle"><?php echo esc_html( sprintf(
+                                /* translators: %s: The discount, e.g. "45%" or "up to 60%". */
+                                __( "Business Reviews' Biggest Black Friday Sale is Live – Save %s!", 'business-review' ),
+                                GRBB_Deal::offText()
+                            ) ); ?></h3>
                         </div>
 
                         <p class="grbbBfcmDesc"><?php esc_html_e( 'The biggest deal of the year just arrived early! This is your once-a-year opportunity to upgrade to Business Reviews Pro at an exclusive price. Unlock multi-platform reviews from Google, Facebook, Yelp, and Trustpilot with schema markup to build instant trust and boost conversions!', 'business-review' ); ?></p>
@@ -283,7 +276,7 @@ if ( ! class_exists( 'GRBB_BFCM_Notice' ) ) {
 
                     <div class="grbbBfcmAction">
                         <button type="button" class="grbbBfcmCloseBtn" id="grbbBfcmCloseBtn" aria-label="Dismiss banner" title="Dismiss">&times;</button>
-                        <a href="<?php echo esc_url( $pricing_url ); ?>" target="_blank" rel="noopener noreferrer" class="grbbBfcmCtaBtn">
+                        <a href="<?php echo esc_url( GRBB_Deal::url() ); ?>" class="grbbBfcmCtaBtn">
                             <?php esc_html_e( 'Unlock PRO Features →', 'business-review' ); ?>
                         </a>
                     </div>
