@@ -1,11 +1,22 @@
-function grbbHandleShortcode(id) {
-	var input = document.querySelector('#grbbFrontShortcode-' + id + ' input');
-	var tooltip = document.querySelector('#grbbFrontShortcode-' + id + ' .tooltip');
+// All Reviews list: click a shortcode field to copy it.
+document.addEventListener('click', function (event) {
+	var input = event.target.closest('[data-business-review-shortcode]');
+	if (!input) {
+		return;
+	}
+	var tooltip = input.parentNode.querySelector('.tooltip');
+	var copied = function () {
+		tooltip.textContent = wp.i18n.__('Copied Successfully!', 'business-review');
+		setTimeout(function () {
+			tooltip.textContent = wp.i18n.__('Copy To Clipboard', 'business-review');
+		}, 1500);
+	};
+
 	input.select();
-	input.setSelectionRange(0, 30);
-	document.execCommand('copy');
-	tooltip.innerHTML = wp.i18n.__('Copied Successfully!', 'business-review');
-	setTimeout(() => {
-		tooltip.innerHTML = wp.i18n.__('Copy To Clipboard', 'business-review');
-	}, 1500);
-}
+	if (navigator.clipboard && window.isSecureContext) {
+		navigator.clipboard.writeText(input.value).then(copied);
+	} else {
+		document.execCommand('copy');
+		copied();
+	}
+});

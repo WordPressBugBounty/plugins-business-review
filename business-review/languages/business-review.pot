@@ -2,26 +2,1418 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Business Reviews – build trust with real customer feedback 1.0.23\n"
+"Project-Id-Version: Business Reviews – build trust with real customer feedback 1.2.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/business-review\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-02T05:39:37+00:00\n"
+"POT-Creation-Date: 2026-12-12T08:57:42+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: business-review\n"
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Plugin from bPlugins"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Toggle navigation"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Our Plugins"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Upgrade Pro"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Danger Zone"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Delete plugin data on uninstall"
+msgstr ""
+
+#. %s: Plugin name.
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "When enabled, every piece of %s data is wiped from your database the moment the plugin is uninstalled."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "What will be permanently deleted:"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "This action cannot be undone. Deactivating the plugin alone is non-destructive — your data is only deleted when you also click \"Delete\" on the plugins screen."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Toggle data deletion on uninstall"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Deletion is ON"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Deletion is OFF"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Data will be removed on uninstall"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Data will be preserved on uninstall"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Saving…"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Dismiss"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Enable data deletion on uninstall?"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Close"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Switching this on means that the next time this plugin is uninstalled, all data, configurations, and settings will be permanently removed from your database."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "There is no recovery once data is deleted. Make sure you have a recent backup."
+msgstr ""
+
+#. Keep <code>DELETE</code> untranslated, the user has to type that exact word.
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Type <code>DELETE</code> to confirm"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Cancel"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Enable deletion"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Failed to save setting."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "All plugin posts and custom post types"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Plugin settings and options"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Layout configuration and meta data"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Taxonomy terms and associations"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "All tracking and analytics data"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Settings"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Manage plugin preferences"
+msgstr ""
+
+#. %s: Plugin name.
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "Control how %s behaves on your site. Destructive options live in their own clearly-marked zone."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Data deletion is enabled"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Your data is protected"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "All plugin data will be permanently removed if the plugin is uninstalled."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Even if you deactivate or uninstall the plugin, your settings and data stay intact."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Release Notes(Changelog)..."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Watch Tutorial"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Getting Started"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Pick how you'd like to start with the plugin - the steps below adapt to your workflow."
+msgstr ""
+
+#. %s: Getting started tab label.
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "Read the %s Documentation"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Read the Full Documentation"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Browse guides, settings reference, and examples for every feature."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Read Documentation →"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Watch Tutorial (opens in a new tab)"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Need any Assistance?"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Our Expert Support Team is always ready to help you out promptly."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Contact Support"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Join Our Community"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Get tutorials, plugin updates, feature announcements, and support from other WordPress users."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Join Now →"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Request a Feature"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Have an idea that would make this plugin even better? Let us know, we love hearing from you."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Submit Request →"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Loving This Plugin? ⭐"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "We're a small team pouring our heart into this plugin, your honest review keeps us going and helps others discover it. It only takes 30 seconds."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Leave a Review"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Read Documentation"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "View Demos"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Plugin active"
+msgstr ""
+
+#. %s: Plugin name.
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "Welcome to %s"
+msgstr ""
+
+#. %s: Current user's first name.
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "Hi <strong>%s</strong>,"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Watch the quick start video (opens in a new tab)"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Watch quick start · 2 min"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Free Plan"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: build/index.js:1
+msgid "Background"
+msgstr ""
+
+#: build/index.js:1
+msgid "Position"
+msgstr ""
+
+#: build/index.js:1
+msgid "Repeat"
+msgstr ""
+
+#: build/index.js:1
+msgid "Fixed"
+msgstr ""
+
+#: build/index.js:1
+msgid "Scroll"
+msgstr ""
+
+#: build/index.js:1
+msgid "Top Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Top Right"
+msgstr ""
+
+#: build/index.js:1
+msgid "Bottom Left"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:1
+msgid "Default"
+msgstr ""
+
+#: build/index.js:1
+msgid "Auto"
+msgstr ""
+
+#: build/index.js:1
+msgid "Cover"
+msgstr ""
+
+#: build/index.js:1
+msgid "Contain"
+msgstr ""
+
+#: build/index.js:1
+msgid "Custom"
+msgstr ""
+
+#: build/index.js:1
+msgid "Color"
+msgstr ""
+
+#: build/index.js:1
+msgid "Gradient"
+msgstr ""
+
+#: build/index.js:1
+msgid "Image"
+msgstr ""
+
+#: build/index.js:1
+msgid "Repeat:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Size:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Overlay Color:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Clear"
+msgstr ""
+
+#: build/index.js:1
+msgid "Type:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Color:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Attachment:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Initial"
+msgstr ""
+
+#: build/index.js:1
+msgid "Local"
+msgstr ""
+
+#: build/index.js:1
+msgid "No Repeat"
+msgstr ""
+
+#: build/index.js:1
+msgid "Repeat X"
+msgstr ""
+
+#: build/index.js:1
+msgid "Repeat Y"
+msgstr ""
+
+#: build/index.js:1
+msgid "Solid"
+msgstr ""
+
+#: build/index.js:1
+msgid "Reset"
+msgstr ""
+
+#: build/index.js:1
+msgid "Palette"
+msgstr ""
+
+#: build/index.js:1
+msgid "Global Colors"
+msgstr ""
+
+#: build/index.js:1
+msgid "Customize"
+msgstr ""
+
+#: build/index.js:1
+msgid "Theme Colors"
+msgstr ""
+
+#: build/index.js:1
+msgid "Background:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Radius:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Upload"
+msgstr ""
+
+#: build/index.js:1
+msgid "Shadow"
+msgstr ""
+
+#: build/index.js:1
+msgid "Horizontal Offset:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Vertical Offset:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Blur:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Blur cannot be negative value!"
+msgstr ""
+
+#: build/index.js:1
+msgid "Spreed:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Shadow Inset?"
+msgstr ""
+
+#: build/index.js:1
+msgid "Help"
+msgstr ""
+
+#: build/index.js:1
+msgid "Rate Plugin"
+msgstr ""
+
+#: build/index.js:1
+msgid "Other Plugins"
+msgstr ""
+
+#: build/index.js:1
+msgid "Paste or type a image URL"
+msgstr ""
+
+#. %s: Media type name, e.g. image.
+#: build/index.js:1
+#, js-format
+msgid "Upload %s"
+msgstr ""
+
+#. 1: Media type name, e.g. image.
+#: build/index.js:1
+#, js-format
+msgid "Upload a %1$s or paste/write %1$s url to get started."
+msgstr ""
+
+#: build/index.js:1
+msgid "Or"
+msgstr ""
+
+#: build/index.js:1
+msgid "URL"
+msgstr ""
+
+#: build/index.js:1
+msgid "Apply"
+msgstr ""
+
+#: build/index.js:1
+msgid "Enter URL"
+msgstr ""
+
+#: build/index.js:1
+msgid "Normal"
+msgstr ""
+
+#: build/index.js:1
+msgid "None"
+msgstr ""
+
+#: build/index.js:1
+msgid "Shadow:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Dashed"
+msgstr ""
+
+#: build/index.js:1
+msgid "Flip Right"
+msgstr ""
+
+#: build/index.js:1
+msgid "Flip Up"
+msgstr ""
+
+#: build/index.js:1
+msgid "Flip Down"
+msgstr ""
+
+#: build/index.js:1
+msgid "Zoom In"
+msgstr ""
+
+#: build/index.js:1
+msgid "Zoom In Up"
+msgstr ""
+
+#: build/index.js:1
+msgid "Zoom In Down"
+msgstr ""
+
+#: build/index.js:1
+msgid "Zoom In Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Zoom In Right"
+msgstr ""
+
+#: build/index.js:1
+msgid "Zoom Out"
+msgstr ""
+
+#: build/index.js:1
+msgid "Zoom Out Up"
+msgstr ""
+
+#: build/index.js:1
+msgid "Dotted"
+msgstr ""
+
+#: build/index.js:1
+msgid "Zoom Out Down"
+msgstr ""
+
+#: build/index.js:1
+msgid "Zoom Out Right"
+msgstr ""
+
+#: build/index.js:1
+msgid "Zoom Out Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Double"
+msgstr ""
+
+#: build/index.js:1
+msgid "Groove"
+msgstr ""
+
+#: build/index.js:1
+msgid "Inset"
+msgstr ""
+
+#: build/index.js:1
+msgid "Outset"
+msgstr ""
+
+#: build/index.js:1
+msgid "Ridge"
+msgstr ""
+
+#: build/index.js:1
+msgid "All Sides"
+msgstr ""
+
+#: build/index.js:1
+msgid "Top"
+msgstr ""
+
+#: build/index.js:1
+msgid "Right"
+msgstr ""
+
+#: build/index.js:1
+msgid "Bottom"
+msgstr ""
+
+#: build/index.js:1
+msgid "Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Top Bottom"
+msgstr ""
+
+#: build/index.js:1
+msgid "Top Right Bottom"
+msgstr ""
+
+#: build/index.js:1
+msgid "Top Right Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Top Bottom Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Right Bottom"
+msgstr ""
+
+#: build/index.js:1
+msgid "Right Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Right Bottom Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Rose Pink"
+msgstr ""
+
+#: build/index.js:1
+msgid "Hover"
+msgstr ""
+
+#: build/index.js:1
+msgid "Sky Blue"
+msgstr ""
+
+#: build/index.js:1
+msgid "Sunset Orange"
+msgstr ""
+
+#: build/index.js:1
+msgid "Emerald Green"
+msgstr ""
+
+#: build/index.js:1
+msgid "Lavender Red"
+msgstr ""
+
+#: build/index.js:1
+msgid "Violet Purple"
+msgstr ""
+
+#: build/index.js:1
+msgid "Hidden"
+msgstr ""
+
+#: build/index.js:1
+msgid "Visible"
+msgstr ""
+
+#: build/index.js:1
+msgid "Fade Up"
+msgstr ""
+
+#: build/index.js:1
+msgid "Fade Down"
+msgstr ""
+
+#: build/index.js:1
+msgid "Fade Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Fade Right"
+msgstr ""
+
+#: build/index.js:1
+msgid "Fade Up Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Fade Up Right"
+msgstr ""
+
+#: build/index.js:1
+msgid "Fade Down Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Fade Down Right"
+msgstr ""
+
+#: build/index.js:1
+msgid "Flip Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Card"
+msgstr ""
+
+#: build/index.js:1
+msgid "Header background:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Hover Shadow:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Quote Icon"
+msgstr ""
+
+#: build/index.js:1
+msgid "Background Color"
+msgstr ""
+
+#: build/index.js:1
+msgid "Padding"
+msgstr ""
+
+#: build/index.js:1
+msgid "Border"
+msgstr ""
+
+#: build/index.js:1
+msgid "Name"
+msgstr ""
+
+#: build/index.js:1
+msgid "Hover Color"
+msgstr ""
+
+#: build/index.js:1
+msgid "Typography controls are available in Business Reviews Pro, a separate plugin."
+msgstr ""
+
+#: build/index.js:1
+msgid "Time"
+msgstr ""
+
+#: build/index.js:1
+msgid "Review Text"
+msgstr ""
+
+#: build/index.js:1
+msgid "Rating Icon"
+msgstr ""
+
+#: build/index.js:1
+#: build/view.js:1
+#: build/admin-dashboard.js:1
+msgid "Google"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:1
+msgid "Facebook"
+msgstr ""
+
+#: build/index.js:1
+#: build/view.js:1
+#: build/admin-dashboard.js:1
+msgid "Yelp"
+msgstr ""
+
+#: build/index.js:1
+#: build/view.js:1
+msgid "Posted On"
+msgstr ""
+
+#: build/index.js:1
+msgid "Text Color"
+msgstr ""
+
+#: build/index.js:1
+msgid "Author Color"
+msgstr ""
+
+#: build/index.js:1
+msgid "Review Type"
+msgstr ""
+
+#: build/index.js:1
+msgid "Top Position"
+msgstr ""
+
+#: build/index.js:1
+msgid "Middle"
+msgstr ""
+
+#: build/index.js:1
+msgid "Elements"
+msgstr ""
+
+#: build/index.js:1
+msgid "Icon"
+msgstr ""
+
+#: build/index.js:1
+msgid "Ratting"
+msgstr ""
+
+#: build/index.js:1
+msgid "Layouts"
+msgstr ""
+
+#: build/index.js:1
+msgid "Select Layout"
+msgstr ""
+
+#: build/index.js:1
+msgid "Columns:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Column Gap:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Row Gap:"
+msgstr ""
+
+#: build/index.js:1
+msgid "The Grid 4, Masonry and Carousel layouts, review pop-ups (toasts) and a review text limit are available in Business Reviews Pro, a separate plugin."
+msgstr ""
+
+#: build/index.js:1
+msgid "Wrapper"
+msgstr ""
+
+#: build/index.js:1
+msgid "Authorization Or Access Token Required"
+msgstr ""
+
+#: build/index.js:1
+msgid "Connect your Google, Facebook, or Yelp account by adding an API key to start displaying your reviews."
+msgstr ""
+
+#: build/index.js:1
+msgid "Configure Api Key"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Open demo"
+msgstr ""
+
+#. 1: Number of demos, 2: Demo category name.
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "<strong>%1$d</strong> demo in %2$s"
+msgid_plural "<strong>%1$d</strong> demos in %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. %d: Number of demos.
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "<strong>%d</strong> demo"
+msgid_plural "<strong>%d</strong> demos"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Live Demos"
+msgstr ""
+
+#. %s: Plugin name.
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "See the %s in action"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Browse ready-made demos. Each one opens on the demo site in a new tab."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Search demos…"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Clear search"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "All"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "No demos found"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Try a different search or category."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Included"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Ready to go Pro?"
+msgstr ""
+
+#. %d: Number of days.
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "Pro adds the features marked \"Pro only\" above, plus future updates and priority support, backed by a %d days money-back guarantee."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Get Pro now →"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Not included"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Compare"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Free vs Pro at a glance"
+msgstr ""
+
+#. %d: Number of features that are only in Pro.
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "See what Pro adds. <strong>%d</strong> feature is only in Pro."
+msgid_plural "See what Pro adds. <strong>%d</strong> features are only in Pro."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Free forever — all the essentials to get started."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "forever"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "You Already Have It"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Everything in Free, plus advanced features and priority support."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "one-time"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Get Pro →"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Feature breakdown"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Filter features…"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Feature"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Free"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Pro"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Pro only"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "No features match your search."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Pricing"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Feature Comparison"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Welcome"
+msgstr ""
+
+#: index.php:187
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Demos"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Can I upgrade my plan later?"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Yes - you can upgrade any time from your account. We prorate the difference automatically."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Will I receive updates if I purchase a lifetime license?"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Yes, a lifetime license holds lifetime updates and never expires, ensuring you always have access to the latest features and bug fixes without recurring fees."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Do you offer refunds?"
+msgstr ""
+
+#. %d: Number of days.
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "Absolutely. Every plan is backed by a %d days no-questions-asked money-back guarantee."
+msgstr ""
+
+#. %d: Number of days.
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "%d days money back"
+msgstr ""
+
+#. %d: Number of days.
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Risk-free purchase"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Lifetime updates"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "On every plan"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Priority support"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Get help when you need it"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Secure checkout"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Powered by Freemius"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Pick the plan that fits your project"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Same powerful features on every plan — just choose how many sites you need. Upgrade or downgrade any time."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Most Popular"
+msgstr ""
+
+#. %s: Price per site.
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "≈ $%s per site"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Use on every site you build."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "One-time payment, pay once forever."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Buy Now ➜"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Same on every plan"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Everything you get, on every license"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Every feature is available on every license tier. The only difference is how many sites you can activate the plugin on."
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Frequently asked questions"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "All reviews saved under Business Reviews → All Reviews (their shortcodes stop showing anything)"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "The Google, Facebook and Yelp keys and connections"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Cached reviews"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Unlimited Sites"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "For agencies & enterprise"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "Single Site"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "For solo creators"
+msgstr ""
+
+#. %d: Number of sites.
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "%d Sites"
+msgstr ""
+
+#: build/admin-dashboard.js:1
+#: build/admin-dashboard.js:2
+msgid "For freelancers"
+msgstr ""
+
+#: build/index.js:1
+msgid "Login with facebook"
+msgstr ""
+
+#: build/index.js:1
+msgid "Google Place API Key"
+msgstr ""
+
+#: build/index.js:1
+msgid "Google Place ID"
+msgstr ""
+
+#: build/index.js:1
+msgid "Review Language"
+msgstr ""
+
+#: build/index.js:1
+msgid "Reviews will be translated into this language by Google."
+msgstr ""
+
+#: build/index.js:1
+msgid "Google returns reviews written in this language, untranslated. Leave as Default to let Google decide, which usually shows the English reviews."
+msgstr ""
+
+#: build/index.js:1
+msgid "Translate reviews to the selected language"
+msgstr ""
+
+#: build/index.js:1
+msgid "When on, Google translates every review into the language chosen above. When off, reviews are shown in their original language."
+msgstr ""
+
+#: build/index.js:1
+msgid " Yelp API Key"
+msgstr ""
+
+#: build/index.js:1
+msgid "Get Help"
+msgstr ""
+
+#: build/index.js:1
+msgid "Yelp Business URL"
+msgstr ""
+
+#: build/index.js:1
+msgid "Save Information"
+msgstr ""
+
+#: includes/custom-post.php:31
+#: includes/custom-post.php:32
+#: build/index.js:1
+msgid "Business Review"
+msgstr ""
+
+#: build/index.js:1
+msgid "Remove Authorization"
+msgstr ""
+
+#: build/index.js:1
+msgid "Connect your Facebook Page by clicking the button below."
+msgstr ""
+
+#: build/index.js:1
+msgid "Default (let Google choose)"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:1
+msgid "Grid 1"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:1
+msgid "Grid 2"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:1
+msgid "Grid 3"
+msgstr ""
+
+#: build/index.js:1
+msgid "General"
+msgstr ""
+
+#: build/index.js:1
+msgid "Style"
+msgstr ""
 
 #. Plugin Name of the plugin
 #: index.php
 msgid "Business Reviews – build trust with real customer feedback"
 msgstr ""
 
+#. Plugin URI of the plugin
+#: index.php
+msgid "https://bplugins.com/products/business-reviews/"
+msgstr ""
+
 #. Description of the plugin
 #: index.php
-msgid "Simple and easy way display your Google ,Facebook and yelp business reviews in your Posts and Pages."
+msgid "Display your Google, Facebook and Yelp business reviews in your posts and pages."
 msgstr ""
 
 #. Author of the plugin
@@ -31,274 +1423,149 @@ msgstr ""
 
 #. Author URI of the plugin
 #: index.php
-msgid "http://bplugins.com"
+msgid "https://bplugins.com"
 msgstr ""
 
-#: business-review/includes/admin-menu.php:33
-#: business-review/includes/admin-menu.php:34
-#: includes/admin-menu.php:33
-#: includes/admin-menu.php:34
-msgid "Demo and Help"
+#: includes/admin-menu.php:35
+msgid "Permission denied."
 msgstr ""
 
-#: business-review/includes/api/BusinessReviewAPI.php:104
-#: includes/api/BusinessReviewAPI.php:104
+#: includes/admin-menu.php:47
+msgid "All plugin data will be deleted when uninstalled."
+msgstr ""
+
+#: includes/admin-menu.php:48
+msgid "Plugin data will be preserved when uninstalled."
+msgstr ""
+
+#: includes/admin-menu.php:69
+#: includes/admin-menu.php:70
+#: index.php:173
+msgid "Help & Demos"
+msgstr ""
+
+#: includes/api/BusinessReviewAPI.php:59
+msgid "Your session has expired. Please reload the page."
+msgstr ""
+
+#. translators: %s: Service name, e.g. "Google".
+#: includes/api/BusinessReviewAPI.php:133
+#, php-format
+msgid "Could not connect to %s. Please try again later."
+msgstr ""
+
+#. translators: 1: Service name, e.g. "Google", 2: Error code the service returned.
+#: includes/api/BusinessReviewAPI.php:140
+#, php-format
+msgid "%1$s did not return the reviews (%2$s). Please check the key and the business details."
+msgstr ""
+
+#. translators: %s: Service name, e.g. "Google".
+#: includes/api/BusinessReviewAPI.php:142
+#, php-format
+msgid "%s did not return the reviews. Please check the key and the business details."
+msgstr ""
+
+#: includes/api/BusinessReviewAPI.php:169
 msgid "Invalid Yelp Business URL. Expected a URL like https://www.yelp.com/biz/your-business-name."
 msgstr ""
 
-#: business-review/includes/api/BusinessReviewAPI.php:126
-#: includes/api/BusinessReviewAPI.php:126
-msgid "Unknown Yelp API error."
+#: includes/api/BusinessReviewAPI.php:307
+msgid "Could not read the connected Facebook Page. Please remove the authorization and connect the Page again."
 msgstr ""
 
-#: business-review/includes/BFCMNotice.php:271
-msgid "Business Reviews' Biggest Black Friday Sale is Live – Up to 45% OFF!"
+#: includes/api/BusinessReviewAPI.php:339
+#: includes/api/BusinessReviewAPI.php:373
+msgid "You are not allowed to do this."
 msgstr ""
 
-#: business-review/includes/BFCMNotice.php:274
-#: includes/BFCMNotice.php:267
-msgid "The biggest deal of the year just arrived early! This is your once-a-year opportunity to upgrade to Business Reviews Pro at an exclusive price. Unlock multi-platform reviews from Google, Facebook, Yelp, and Trustpilot with schema markup to build instant trust and boost conversions!"
+#: includes/api/BusinessReviewAPI.php:344
+#: includes/api/BusinessReviewAPI.php:351
+msgid "The Facebook connection could not be completed. Please try again."
 msgstr ""
 
-#: business-review/includes/BFCMNotice.php:277
-#: includes/BFCMNotice.php:270
-msgid "Google & Facebook Reviews"
-msgstr ""
-
-#: business-review/includes/BFCMNotice.php:278
-#: includes/BFCMNotice.php:271
-msgid "Yelp & Trustpilot Integration"
-msgstr ""
-
-#: business-review/includes/BFCMNotice.php:279
-#: includes/BFCMNotice.php:272
-msgid "SEO Review Schema Markup"
-msgstr ""
-
-#: business-review/includes/BFCMNotice.php:280
-#: includes/BFCMNotice.php:273
-msgid "Badge & Grid Layouts"
-msgstr ""
-
-#: business-review/includes/BFCMNotice.php:287
-#: includes/BFCMNotice.php:280
-msgid "Unlock PRO Features →"
-msgstr ""
-
-#: business-review/includes/custom-post.php:22
-#: business-review/includes/custom-post.php:23
-#: includes/custom-post.php:22
-#: includes/custom-post.php:23
-msgid "Business Review"
-msgstr ""
-
-#: business-review/includes/custom-post.php:24
-#: includes/custom-post.php:24
+#: includes/custom-post.php:33
 msgid "Business Reviews"
 msgstr ""
 
-#: business-review/includes/custom-post.php:25
-#: includes/custom-post.php:25
+#: includes/custom-post.php:34
 msgid "All Reviews"
 msgstr ""
 
-#: business-review/includes/custom-post.php:26
-#: includes/custom-post.php:26
+#: includes/custom-post.php:35
 msgid "Add New"
 msgstr ""
 
-#: business-review/includes/custom-post.php:27
-#: includes/custom-post.php:27
-msgid "&#8627; Add New"
+#: includes/custom-post.php:36
+msgid "Add New Review"
 msgstr ""
 
-#: business-review/includes/custom-post.php:28
-#: includes/custom-post.php:28
+#: includes/custom-post.php:37
 msgid "Edit"
 msgstr ""
 
-#: business-review/includes/custom-post.php:29
-#: includes/custom-post.php:29
+#: includes/custom-post.php:38
 msgid "New"
 msgstr ""
 
-#: business-review/includes/custom-post.php:30
-#: includes/custom-post.php:30
+#: includes/custom-post.php:39
 msgid "View"
 msgstr ""
 
-#: business-review/includes/custom-post.php:31
-#: includes/custom-post.php:31
+#: includes/custom-post.php:40
 msgid "Search"
 msgstr ""
 
-#: business-review/includes/custom-post.php:32
-#: includes/custom-post.php:32
-msgid "Sorry, we couldn't find the that you are looking for."
+#: includes/custom-post.php:41
+msgid "No reviews found."
 msgstr ""
 
-#: business-review/includes/custom-post.php:109
-#: includes/custom-post.php:109
-#: assets/js/admin.js:9
-#: business-review/assets/js/admin.js:9
+#: includes/custom-post.php:100
+msgid "Shortcode"
+msgstr ""
+
+#: includes/custom-post.php:101
+msgid "Date"
+msgstr ""
+
+#: includes/custom-post.php:111
+#: assets/js/admin.js:11
 msgid "Copy To Clipboard"
 msgstr ""
 
-#: business-review/index.php:77
-#: index.php:77
-msgid "Go Pro!"
+#: index.php:178
+msgid "Business Reviews Pro"
 msgstr ""
 
-#: business-review/index.php:86
-msgid "Black Friday: Save 45%!"
-msgstr ""
-
-#: business-review/index.php:99
-#: index.php:101
+#: index.php:186
 msgid "Docs & FAQs"
 msgstr ""
 
-#: business-review/index.php:102
-#: index.php:104
-msgid "Demos"
-msgstr ""
-
-#. translators: %s: The discount, e.g. "45%" or "up to 60%".
-#: includes/BFCMNotice.php:262
-#, php-format
-msgid "Business Reviews' Biggest Black Friday Sale is Live – Save %s!"
-msgstr ""
-
-#. translators: %d: Lifetime discount percentage.
-#: includes/Deal.php:47
-#, php-format
-msgid "up to %d%%"
-msgstr ""
-
-#. translators: %d: Discount percentage.
-#: includes/Deal.php:49
-#, php-format
-msgid "%d%%"
-msgstr ""
-
-#. translators: %d: Lifetime discount percentage.
-#: includes/Deal.php:65
-#, php-format
-msgid "UP TO %d%%"
-msgstr ""
-
-#. translators: %d: Discount percentage.
-#: includes/Deal.php:67
-#, php-format
-msgid "%d%% OFF"
-msgstr ""
-
-#: includes/Deal.php:71
-msgid "Black Friday Deal"
-msgstr ""
-
-#: includes/Deal.php:72
-msgid "Black Friday"
-msgstr ""
-
-#. translators: %s: The discount, e.g. "45%" or "up to 60%".
-#: index.php:86
-#, php-format
-msgid "Get Pro Now and Save %s in this BFCM!"
-msgstr ""
-
-#: assets/js/admin.js:7
-#: business-review/assets/js/admin.js:7
+#: assets/js/admin.js:9
 msgid "Copied Successfully!"
 msgstr ""
 
-#: build/admin-dashboard.js:2
-msgid "Black Friday · Cyber Monday"
-msgstr ""
-
-#: build/admin-dashboard.js:2
-msgid "You are on the free version. Upgrade at our lowest price of the year and unlock more Facebook reviews, Masonry and Carousel layouts, reviews as toast pop-ups and full typography controls."
-msgstr ""
-
-#: build/admin-dashboard.js:2
-msgid "More Facebook reviews"
-msgstr ""
-
-#: build/admin-dashboard.js:2
-msgid "Show up to 500 page reviews instead of six"
-msgstr ""
-
-#: build/admin-dashboard.js:2
-msgid "Masonry and Carousel layouts"
-msgstr ""
-
-#: build/admin-dashboard.js:2
-msgid "Plus the Grid 4 layout"
-msgstr ""
-
-#: build/admin-dashboard.js:2
-msgid "Reviews as toast pop-ups"
-msgstr ""
-
-#: build/admin-dashboard.js:2
-msgid "Show your reviews one by one in a corner of the page"
-msgstr ""
-
-#: build/admin-dashboard.js:2
-msgid "Toast position, duration and animation"
-msgstr ""
-
-#: build/admin-dashboard.js:2
-msgid "Six positions with Slide, Flip, Zoom or Bounce"
-msgstr ""
-
-#: build/admin-dashboard.js:2
-msgid "Typography controls"
-msgstr ""
-
-#: build/admin-dashboard.js:2
-msgid "Fonts for the name, time, review text and \"Posted on\" line"
-msgstr ""
-
-#: build/admin-dashboard.js:2
-msgid "Review text limit"
-msgstr ""
-
-#: build/admin-dashboard.js:2
-msgid "Shorten long reviews with a Show More button"
-msgstr ""
-
-#: build/admin-dashboard.js:2
-#, js-format
-msgid "Sale ends %s. Prices are in USD."
-msgstr ""
-
 #: build/block.json
-#: business-review/build/block.json
 msgctxt "block title"
 msgid "Business Review"
 msgstr ""
 
 #: build/block.json
-#: business-review/build/block.json
 msgctxt "block description"
-msgid "Simple and easy way display your Google ,Facebook and yelp business reviews in your Posts and Pages."
+msgid "Display your Google, Facebook and Yelp business reviews in your posts and pages."
 msgstr ""
 
 #: build/block.json
-#: business-review/build/block.json
 msgctxt "block keyword"
 msgid "business"
 msgstr ""
 
 #: build/block.json
-#: business-review/build/block.json
 msgctxt "block keyword"
 msgid "review"
 msgstr ""
 
 #: build/block.json
-#: business-review/build/block.json
 msgctxt "block keyword"
 msgid "block"
 msgstr ""

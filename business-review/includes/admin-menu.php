@@ -1,64 +1,92 @@
 <?php
+namespace BusinessReview;
 
-if (!defined('ABSPATH')) {exit;}
-if(!class_exists('brAdminMenu')) {
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 
-    class brAdminMenu {
+if ( ! class_exists( __NAMESPACE__ . '\AdminMenu' ) ) {
 
-        private $page_hook = '';
+	// The "Help & Demos" dashboard under Business Reviews. It sends no request of its own: pricing and
+	// the Free vs Pro list are bundled with the plugin, and its pictures ship in assets/images/.
+	class AdminMenu {
 
-        public function __construct() {
-            add_action( 'admin_enqueue_scripts', [$this, 'adminEnqueueScripts'] );
-            add_action( 'admin_menu', [$this, 'adminMenu'] );
-        }
+		private $hook = '';
 
-        public function adminEnqueueScripts($hook) {
-            // Only load the dashboard bundle on this plugin's own admin page.
-            if ( $hook !== $this->page_hook && $hook !== GRBB_Deal::$hookSuffix ) {
-                return;
-            }
-            wp_enqueue_style( 'grbb-admin-dashboard', GRBB_DIR . 'build/admin-dashboard.css', [], GRBB_PLUGIN_VERSION );
-            wp_enqueue_script( 'grbb-admin-dashboard', GRBB_DIR . 'build/admin-dashboard.js', [ 'react', 'react-dom', 'wp-data', "wp-api", "wp-util", "wp-i18n"], GRBB_PLUGIN_VERSION, true );
-            wp_set_script_translations( 'grbb-admin-dashboard', 'business-review', GRBB_DIR_PATH . 'languages' );
-        }
+		// Where "Delete data on uninstall" is kept.
+		const OPTIONS_KEY      = 'business_review_options';
+		const UNINSTALL_ACTION = 'business_review_save_uninstall_option';
 
-        public function adminMenu(){
-            $menuIcon = "<svg xmlns='http://www.w3.org/2000/svg' width='24px' height='24px' fill='#fff' viewBox='0 0 24 24'><path d='M10.3 6.74a.75.75 0 01-.04 1.06l-2.908 2.7 2.908 2.7a.75.75 0 11-1.02 1.1l-3.5-3.25a.75.75 0 010-1.1l3.5-3.25a.75.75 0 011.06.04zm3.44 1.06a.75.75 0 111.02-1.1l3.5 3.25a.75.75 0 010 1.1l-3.5 3.25a.75.75 0 11-1.02-1.1l2.908-2.7-2.908-2.7z' /><path fillRule='evenodd' d='M1.5 4.25c0-.966.784-1.75 1.75-1.75h17.5c.966 0 1.75.784 1.75 1.75v12.5a1.75 1.75 0 01-1.75 1.75h-9.69l-3.573 3.573A1.457 1.457 0 015 21.043V18.5H3.25a1.75 1.75 0 01-1.75-1.75V4.25zM3.25 4a.25.25 0 00-.25.25v12.5c0 .138.112.25.25.25h2.5a.75.75 0 01.75.75v3.19l3.72-3.72a.75.75 0 01.53-.22h10a.25.25 0 00.25-.25V4.25a.25.25 0 00-.25-.25H3.25z' /></svg>";
+		public function __construct() {
+			add_action( 'admin_enqueue_scripts', [ $this, 'adminEnqueueScripts' ] );
+			add_action( 'admin_menu', [ $this, 'adminMenu' ] );
+			add_action( 'wp_ajax_' . self::UNINSTALL_ACTION, [ $this, 'saveUninstallOption' ] );
+		}
 
-             
+		public static function deleteDataOnUninstall() {
+			return ! empty( ( (array) get_option( self::OPTIONS_KEY, [] ) )['delete_data_on_uninstall'] );
+		}
 
-            
-            $this->page_hook = add_submenu_page(
-                'edit.php?post_type=grbb',
-                __('Demo and Help', 'business-review'),
-                __('Demo and Help', 'business-review'),
-                'manage_options',
-                'business-review',
-                [$this, 'grbbHelpPage']
-            );
+		// The Settings page's "Delete data on uninstall" switch. Administrators only.
+		public function saveUninstallOption() {
+			check_ajax_referer( self::UNINSTALL_ACTION, 'nonce' );
 
-        }
+			if ( ! current_user_can( 'manage_options' ) ) {
+				wp_send_json_error( __( 'Permission denied.', 'business-review' ), 403 );
+			}
 
-        public function grbbHelpPage()
-        {?>
-            <div
-                id='grbbDashboard'
-                data-info='<?php echo esc_attr( wp_json_encode( [
-                    'version'   => GRBB_PLUGIN_VERSION,
-                    'adminUrl'  => admin_url(),
-                    'isPremium' => function_exists( 'grbb_fs' ) && grbb_fs()->can_use_premium_code(),
-                    'bfcm'      => [
-                        'show'       => class_exists( 'GRBB_BFCM_Notice' ) ? GRBB_BFCM_Notice::get_instance()->is_active() : false,
-                        'nonce'      => wp_create_nonce( 'grbb_bfcm_dismiss_nonce' ),
-                        'ajaxUrl'    => admin_url( 'admin-ajax.php' ),
-                        'pricingUrl' => GRBB_Deal::url(),
-                        'endTime'    => GRBB_Deal::endTime() * 1000,
-                        'offText'    => GRBB_Deal::offText(),
-                    ],
-                ] ) ); ?>'
-            >
-            </div>
-        <?php } 
-    }
-    new brAdminMenu();
+			$enabled = isset( $_POST['enabled'] ) && 'true' === sanitize_text_field( wp_unslash( $_POST['enabled'] ) );
+
+			$options                             = (array) get_option( self::OPTIONS_KEY, [] );
+			$options['delete_data_on_uninstall'] = $enabled;
+			update_option( self::OPTIONS_KEY, $options );
+
+			wp_send_json_success( [
+				'enabled' => $enabled,
+				'message' => $enabled
+					? __( 'All plugin data will be deleted when uninstalled.', 'business-review' )
+					: __( 'Plugin data will be preserved when uninstalled.', 'business-review' ),
+			] );
+		}
+
+		public function adminEnqueueScripts( $hook ) {
+			if ( ! $this->hook || $hook !== $this->hook ) {
+				return;
+			}
+			$asset = require BUSINESS_REVIEW_DIR_PATH . 'build/admin-dashboard.asset.php';
+
+			wp_enqueue_style( 'business-review-admin-dashboard', BUSINESS_REVIEW_DIR . 'build/admin-dashboard.css', [], BUSINESS_REVIEW_VERSION );
+			// wp-util is added because the bundle calls the wp.ajax global.
+			wp_enqueue_script( 'business-review-admin-dashboard', BUSINESS_REVIEW_DIR . 'build/admin-dashboard.js', array_unique( array_merge( $asset['dependencies'], [ 'wp-util' ] ) ), $asset['version'], true );
+			wp_set_script_translations( 'business-review-admin-dashboard', 'business-review', BUSINESS_REVIEW_DIR_PATH . 'languages' );
+			// The dashboard's logo, banner and video picture ship with the plugin.
+			wp_add_inline_script( 'business-review-admin-dashboard', 'window.businessReviewImagesUrl = ' . wp_json_encode( BUSINESS_REVIEW_ASSETS_DIR . 'images/' ) . ';', 'before' );
+		}
+
+		public function adminMenu() {
+			$this->hook = add_submenu_page(
+				'edit.php?post_type=grbb',
+				__( 'Help & Demos', 'business-review' ),
+				__( 'Help & Demos', 'business-review' ),
+				'manage_options',
+				'business-review',
+				[ $this, 'helpPage' ]
+			);
+		}
+
+		public function helpPage() {
+			?>
+			<div
+				id="businessReviewDashboard"
+				data-info="<?php echo esc_attr( wp_json_encode( [
+					'version'               => BUSINESS_REVIEW_VERSION,
+					'adminUrl'              => admin_url(),
+					'deleteDataOnUninstall' => self::deleteDataOnUninstall(),
+					'uninstallNonce'        => wp_create_nonce( self::UNINSTALL_ACTION ),
+				] ) ); ?>"
+			></div>
+			<?php
+		}
+	}
+	new AdminMenu();
 }

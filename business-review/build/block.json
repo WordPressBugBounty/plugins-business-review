@@ -3,9 +3,9 @@
   "apiVersion": 3,
   "name": "grbb/business-review",
   "title": "Business Review",
-  "description": "Simple and easy way display your Google ,Facebook and yelp business reviews in your Posts and Pages.",
+  "description": "Display your Google, Facebook and Yelp business reviews in your posts and pages.",
   "category": "widgets",
-  "version": "1.0.23",
+  "version": "1.2.0",
   "keywords": [
     "business",
     "review",
@@ -362,24 +362,10 @@
   },
   "editorScript": [
     "file:./index.js",
-    "jquery",
-    "MiniMasonry",
-    "wp-api",
-    "wp-api-request",
-    "wp-util"
+    "wp-api"
   ],
   "editorStyle": "file:./index.css",
-  "style": [
-    "file:./view.css",
-    "bsb-style",
-    "lbb-plyr-style"
-  ],
+  "style": "file:./view.css",
   "render": "file:./render.php",
-  "viewScript": [
-    "file:./view.js",
-    "jquery",
-    "MiniMasonry",
-    "wp-util",
-    "wp-api"
-  ]
+  "viewScript": "file:./view.js"
 }
